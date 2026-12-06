@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.184.1](https://github.com/openfoodfacts/open-prices-frontend/compare/v1.184.0...v1.184.1) (2026-12-06)
+
+
+### Technical
+
+* **CreateOffProduct:** only use the prices API, sortable by product proof_count ([#2650](https://github.com/openfoodfacts/open-prices-frontend/issues/2650)) ([7787c69](https://github.com/openfoodfacts/open-prices-frontend/commit/7787c698996659e0b2af45ddd544acf7b3f1d8aa))
+* **CreateOffProduct:** show contributed names in the missing products grid ([#2649](https://github.com/openfoodfacts/open-prices-frontend/issues/2649)) ([6bcb889](https://github.com/openfoodfacts/open-prices-frontend/commit/6bcb889d459fcb37aeec937dae05237f446db7ba))
+* **Product Detail:** show contributed names for missing products ([#2628](https://github.com/openfoodfacts/open-prices-frontend/issues/2628)) ([d76638e](https://github.com/openfoodfacts/open-prices-frontend/commit/d76638e5236e19e158e77916ed200534120dcb4a))
+
 ## [1.184.0](https://github.com/openfoodfacts/open-prices-frontend/compare/v1.183.0...v1.184.0) (2026-12-06)
 
 
